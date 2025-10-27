@@ -1,0 +1,554 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style-type: none;
+}
+body{
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+header {
+  display: flex;
+  align-items: center;
+justify-content: space-between;
+  padding: 10px 20px;
+}
+header form{
+  width: 30%;
+}
+header form input{
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background-color: rgb(233, 229, 229);
+  border-radius: 10px;
+  transition: outline-offset 0.2s ease;
+}
+header form input:focus{
+  outline:solid 1px blue;
+  outline-offset: 2px;
+}
+header nav ul {
+  display:flex;
+  justify-content: flex-end;
+  gap: 40px;
+  /* margin-left: 54rem; */
+  /* border: solid; */
+}
+
+header nav ul li {
+  cursor: pointer;
+  font-size: 1.2rem;
+  
+
+}
+
+main{
+   height: 100%;
+  }
+
+main section{
+  height: 100%;
+} 
+#totalPrice{
+  border-top: 0.5px solid;
+  position: relative;
+  left: 7rem;
+} 
+#head-cart{
+  position: relative;
+  left: 9rem;
+}
+/* .empty{
+  font-size: 1.5rem;
+  position: relative;
+  top: 10rem;
+  left: 5rem;
+} */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 10px;
+}
+table {
+  border-collapse: collapse;
+  
+  width: 100%;
+}
+
+.card-container table tr td {
+  font-size: 1.3rem;
+  text-align: center;
+}
+.card-container table tr td button{
+  height: 1.7rem;
+  width: 6rem;
+  border: none;
+  /* background-color: orange; */
+
+}
+.card-container table tr td button:hover{
+  background-color: black;
+  color: white;
+  
+}
+
+#cartIcon{
+  cursor: pointer;
+  font-size: 1.2rem;
+}
+
+.img-container {
+  width: 80%;
+}
+#cart{
+  background-color: #fff;
+  position: fixed;
+  top: 0;
+  height: 100vh;
+  width: 400px;
+  display: none; 
+  box-shadow: 0 0 10px #000000;
+  z-index: 1000;
+  
+}
+
+#cart table{
+  width: 100%;
+}
+#cart table tbody td:has(div){
+  width: 30%;
+}
+#cart table th,#cart table td{
+  padding: 5px;
+}
+#cart table tbody td img{
+  width: 100%;
+}
+#cart table tbody,
+#cart table thead{
+  display: block;
+}
+#cart table tbody{
+  height: 650px;
+  overflow-y: auto;
+}
+#cart table tfoot button{
+  width: 100%;
+  height: 5vh;
+}
+#cart table thead tr th{
+  font-size: 1.3rem;
+}
+#cart table tbody tr button{
+  height: 1.5rem;
+  width: 1.8rem;
+  border: none;
+  font-size: 1rem;
+} 
+#cart table tbody tr button:hover{
+  background-color: black;
+  color: white;
+}
+#cart table tfoot tr td button{
+  background-color: #fff;
+  border: 0.2px solid;
+}
+#cart table tfoot tr td button:hover{
+  background-color: black;
+  color: white;
+}
+#btn-cart{
+  margin-top: 25rem;
+  position: absolute;
+}
+
+#back-btn{
+  margin-top: 25rem;
+  position: absolute;
+  margin-left: 8rem;
+}
+
+/* viewDetails */
+
+#viewDetails {
+  display: flex;
+  padding: 20px;
+  gap: 10px;
+}
+
+.view-details-container {
+  /* text-align: center; */
+  /* background: #fff; */
+  /* padding: 20px; */
+  /* border-radius: 15px; */
+  /* box-shadow: 0 2px 10px rgba(0,0,0,0.1); */
+}
+
+.view-details-container h2 {
+  font-size: 1.5rem;
+  margin: 10px 0;
+  
+}
+
+.view-details-container p {
+  margin: 8px 0;
+  color: #555;
+  animation: ease-in-out;
+}
+
+.view-details-container button {
+  /* display: flex; */
+  margin: 8px;
+  padding: 10px 15px;
+  border: none;
+  /* background-color: #007bff; */
+  color: #030303;
+  /* border-radius: 8px; */
+  cursor: pointer;
+  position:relative;
+}
+.view-details-container button:hover {
+    background-color: black;
+  color: white;
+}
+
+#viewDetails{
+  display: none;
+}
+
+/* nextbtn */
+#prev-btn{
+  
+}
+/* //image slider */
+
+
+#checkout {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+  gap: 20px;
+}
+
+.checkout-item {
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 15px;
+  text-align: center;
+  max-width: 400px;
+  background-color: #fafafa;
+}
+
+
+/* Animation keyframes */
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes glowText {
+  0% { text-shadow: 0 0 5px rgba(255, 255, 255, 0.4); }
+  50% { text-shadow: 0 0 20px rgba(0, 123, 255, 0.8); }
+  100% { text-shadow: 0 0 5px rgba(255, 255, 255, 0.4); }
+}
+
+/* Animated product name */
+/* .view-details-container h2 {
+  font-size: 2rem;
+  color: #222;
+  animation: fadeSlideIn 0.7s ease-out forwards, glowText 2s infinite alternate;
+} */
+
+/* Animated price */
+.view-details-container p:nth-of-type(1) {
+  color: #333;
+  font-weight: 600;
+  font-size: 1.2rem;
+  animation: fadeSlideIn 0.9s ease-out forwards;
+}
+
+/* Animated description */
+.view-details-container p:nth-of-type(2) {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.6;
+  animation: fadeSlideIn 1.1s ease-out forwards;
+}
+
+/* Image animation */
+.view-details-container img.detail-img {
+  animation: fadeSlideIn 1.2s ease-out forwards;
+  /* box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); */
+}
+
+/* Register page */
+/* .register-head{
+        width: 100%;
+        display: none;
+        align-items: center;
+        justify-content: space-between;
+        padding: 15px 40px;
+        background-color: #fff;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      } */
+
+      .head-logo-apple img {
+        height: 3.5rem;
+      }
+
+      .container-regid {
+        background-color: #fff;
+        margin: 40px 20px;
+        padding: 30px 40px;
+        /* border-radius: 10px; */
+        max-width: 400px;
+        width: 100%;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      }
+
+      #appleh2font{
+        text-align: center;
+        margin-bottom: 10px;
+      }
+
+      #appleh4font{
+        font-weight: 100;
+        font-size: 13.5px;
+        text-align: center;
+        margin-bottom: 10px;
+      }
+
+      #appleh4font a{
+         color: blue;
+        text-decoration: none;
+      }
+      
+      #appleh4font a:hover{
+        text-decoration: underline;
+      }
+
+      label {
+        display: block;
+        font-weight: bold;
+        margin-top: 10px;
+      }
+
+      input,
+      select {
+        width: 100%;
+        padding: 10px;
+        margin-top: 5px;
+        border: 1px solid #ccc;
+        /* border-radius: 5px; */
+        font-size: 15px;
+      }
+
+      #apple-reg{
+        width: 100%;
+        padding: 10px;
+        border: none;
+        font-size: 16px;
+        /* border-radius: 5px; */
+        margin-top: 20px;
+        cursor: pointer;
+      }
+
+      #apple-reg:hover {
+        background-color: black;
+        color: white;
+      }
+
+      /* -------- Responsive Layouts -------- */
+
+/* Tablets */
+@media (max-width: 768px) {
+  .container-regid {
+    padding: 25px 20px;
+  }
+
+  #appleh2font {
+    font-size: 1.6rem;
+  }
+
+  input,
+  select,
+  button {
+    font-size: 0.95rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .container-regid {
+    width: 95%;
+    padding: 20px 15px;
+  }
+
+  #appleh2font {
+    font-size: 1.4rem;
+  }
+
+  #appleh4font {
+    font-size: 0.9rem;
+  }
+
+  input,
+  select,
+  button {
+    padding: 10px;
+  }
+}
+
+
+/* //loginpage */
+/* Apple logo section */
+.loginlogo img {
+  width: 55px;
+  height: 55px;
+  margin-bottom: 10px;
+}
+
+/* Headings */
+.loginh3f {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #000;
+  margin-bottom: 5px;
+}
+
+.loginh4f {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+/* Input field */
+#appleidlogin {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  margin-bottom: 15px;
+  transition: border-color 0.3s ease;
+}
+
+#appleidlogin:focus {
+  border-color: #0071e3;
+  outline: none;
+}
+
+/* Buttons */
+#loginbtn{
+  width: 100%;
+  padding: 12px;
+  border: none;
+  /* border-radius: 8px; */
+  font-size: 1rem;
+  font-weight: 600;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+#loginbtn:hover{
+  background-color: black;
+  color: white;
+}
+
+
+/* Small text */
+h5 {
+  font-size: 0.85rem;
+  color: #777;
+  margin-top: 10px;
+}
+
+/* Remember me section */
+.remember {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.remember input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+}
+
+.remember label {
+  font-size: 0.95rem;
+  color: #333;
+}
+
+/* -------- Responsive Layouts -------- */
+
+/* Tablets */
+@media (max-width: 768px) {
+  .logincontainer {
+    padding: 25px 20px;
+  }
+
+  .loginh3f {
+    font-size: 1.4rem;
+  }
+
+  #appleidlogin,
+  button {
+    font-size: 0.95rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .logincontainer {
+    width: 95%;
+    padding: 20px 15px;
+  }
+
+  .loginh3f {
+    font-size: 1.3rem;
+  }
+
+  .loginh4f {
+    font-size: 0.9rem;
+  }
+
+  button {
+    padding: 10px;
+  }
+}
+
+
+
+
+
+
+
+
+

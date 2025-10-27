@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Store</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+
+  <body>
+    <header>
+      <div class="head-logo">
+        <h1></h1>
+      </div>
+      <form action="">
+        <input type="search" name="" placeholder="Search a Product" id="" />
+      </form>
+      <nav>
+        <ul>
+          <li data-id="iMac">Mac</li>
+          <!-- <li data-id="about">About</li> -->
+          <li data-id="shop">Shop</li>
+          <li id="userprofile"><i class="fa-solid fa-user"></i></li>
+        </ul>
+      </nav>
+      <ul>
+        <li id="cartIcon"><i class="fa-solid fa-cart-shopping"></i></li>
+      </ul>
+    </header>
+
+    <main>
+      <section id="home">Home</section>
+      <section id="about">About</section>
+      <section id="shop">
+        <div class="card-container">
+          <aside>
+            <ul>
+              <li data-item="mobiles">mobiles</li>
+            </ul>
+          </aside>
+          <div class="product-item"></div>
+        </div>
+      </section>
+      <section id="iMac">
+        <div class="mac-container">
+          <aside>
+            <ul>
+              <li data-item="Mac">mac</li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+      <section id="contact">contact</section>
+
+      <section id="cart">
+        <table>
+          <thead>
+            <tr>
+              <th id="head-cart">MyCart</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+          <hr />
+          <tfoot>
+            <th id="totalPrice">17000</th>
+            <tr>
+              <td>
+                <a href="checkout.html"
+                  ><button id="checkbtn">Checkout</button></a
+                >
+              </td>
+            </tr>
+          </tfoot>
+        </table>
+      </section>
+
+      <section
+        id="viewDetails"
+        style="display: flex; flex-direction: column; align-items: center"
+      >
+        <div class="view-details-container"></div>
+      </section>
+
+      <section
+        id="checkout"
+        style="display: flex; flex-direction: column; align-items: center"
+      ></section>
+
+      <section
+        id="profile"
+        style="display: flex; flex-direction: column; align-items: center"
+      >
+        <div class="profilecontainer"></div>
+      </section>
+
+      <section
+        id="loginpage"
+        style="display: flex; flex-direction: column; align-items: center"
+      >
+        <div id="logincontainer"></div>
+      </section>
+  
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>

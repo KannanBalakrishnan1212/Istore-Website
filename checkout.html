@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      background: #f3f4f6;
+      color: #111827;
+    }
+    header {
+      background: #656564;
+      color: #f9f6f6;
+      padding: 16px 32px;
+      font-size: 20px;
+      font-weight: 600;
+    }
+    main {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 24px;
+      gap: 24px;
+    }
+    .cart-summary, .checkout-form {
+      background: #fff;
+      border-radius: 12px;
+      padding: 24px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    }
+    .cart-summary {
+      flex: 1;
+      min-width: 320px;
+      max-width: 500px;
+    }
+    .checkout-form {
+      flex: 1;
+      min-width: 320px;
+      max-width: 500px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    th, td {
+      padding: 8px;
+      border-bottom: 1px solid #e5e7eb;
+      text-align: left;
+    }
+    th {
+      font-weight: 600;
+      background: #f9fafb;
+    }
+    .total-row td {
+      font-weight: 700;
+    }
+    .empty {
+      text-align: center;
+      padding: 40px;
+      color: #6b7280;
+      font-size: 18px;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    input, select {
+      padding: 10px 12px;
+      border: 1px solid #d1d5db;
+      border-radius: 6px;
+      font-size: 15px;
+    }
+    .img-pay{
+      display: flex;
+      height: 14vh;
+      justify-content: center;
+    }
+    button {
+      
+      background-color: #fff;
+      border: 0.2px solid;
+      
+      border-radius: 6px;
+      padding: 12px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.2s ease;
+    }
+    button:hover {
+      background-color: black;
+  color: white;
+    }
+  </style>
+</head>
+<body>
+  <header>Checkout</header>
+
+  <main>
+    <section class="cart-summary">
+      <h2>Order Summary</h2>
+      <table id="cartTable"></table>
+      <div id="totalSection"></div>
+    </section>
+
+    <section class="checkout-form">
+      <h2>Shipping Details</h2>
+      <form id="checkoutForm">
+        <input type="text" placeholder="Full Name" required />
+        <input type="email" placeholder="Email" required />
+        <input type="text" placeholder="Phone Number" required />
+        <input type="text" placeholder="Address" required />
+        <input type="text" placeholder="City" required />
+        <select required>
+          <option value="">Select Payment Method</option>
+          <option value="cod">Cash on Delivery</option>
+          <option value="card">Credit / Debit Card</option>
+          <option value="upi">UPI</option>
+        </select>
+        <button type="submit">Place Order</button>
+      </form>
+    </section>
+
+
+    <!-- <marquee behavior="alternate" direction="right"> -->
+      <div class="img-pay">
+      <img src="applepay.png" alt="">
+      <img src="gpay.png" alt="">
+      <img src="upi.png" alt="">
+      <img src="phonepe.png" alt="">
+      <img src="visa.png" alt="">
+      <img src="paypal.png" alt="">
+    </div>
+    <!-- </marquee> -->
+    
+  </main>
+
+  <script>
+    // Retrieve cart from localStorage
+    const cart = JSON.parse(localStorage.getItem("cart")) || [];
+    const cartTable = document.getElementById("cartTable");
+    const totalSection = document.getElementById("totalSection");
+
+    function renderCart() {
+      if (cart.length === 0) {
+        cartTable.innerHTML = '<tr><td class="empty" colspan="3">🛒 Your cart is empty</td></tr>';
+        totalSection.innerHTML = "";
+        return;
+      }
+
+      let rows = `
+        <tr>
+          <th>Product</th>
+          <th>Qty</th>
+          <th>Price</th>
+        </tr>
+      `;
+
+      let subtotal = 0;
+
+      cart.forEach((item) => {
+        const qty = item.qty || 1;
+        const price = item.price * qty;
+        subtotal += price;
+        rows += `
+          <tr>
+            <td>${item.name}</td>
+            <td>${qty}</td>
+            <td>₹${price.toFixed(2)}</td>
+          </tr>
+        `;
+      });
+
+      const tax = subtotal * 0.02;
+      const grandTotal = subtotal + tax;
+
+      rows += `
+        <tr class="total-row"><td colspan="2">Subtotal</td><td>₹${subtotal.toFixed(2)}</td></tr>
+        <tr class="total-row"><td colspan="2">Tax (2%)</td><td>₹${tax.toFixed(2)}</td></tr>
+        <tr class="total-row"><td colspan="2">Total</td><td>₹${grandTotal.toFixed(2)}</td></tr>
+      `;
+
+      cartTable.innerHTML = rows;
+    }
+
+    renderCart();
+
+    // Checkout form submission
+    document.getElementById("checkoutForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+
+      if (cart.length === 0) {
+        alert("Your cart is empty!");
+        return;
+      }
+
+      alert("🎉 Order placed successfully! Thank you for shopping with us.");
+      localStorage.removeItem("cart"); // clear cart after order
+      window.location.href = "index.html"; // go back to home page
+    });
+  </script>
+</body>
+</html>

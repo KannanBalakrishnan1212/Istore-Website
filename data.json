@@ -1,0 +1,414 @@
+{
+  "mobiles": [
+    {
+      "id": 1,
+      "name": "iphone11",
+      "price": 45000,
+      "images": [
+        {
+          "name": "iphone11",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1759229141/71i2XhHU3pL._SX679__ahkvnh.jpg"
+        },
+        {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760100200/71DjxIGy0ZL._SL1500__cclme1.jpg"
+        },
+         {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760101630/7155Vt4EulL._SL1500__ieq3ac.jpg"
+        }
+        ,
+         {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760101707/81A4mZpvWBL._SL1500__bwcq1k.jpg"
+        }
+        ,
+         {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760101830/81a0mY01LLL._SL1500__hrlmcw.jpg"
+        }
+        ,
+         {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760101777/71Y5I3LK5CL._SL1500__iswmck.jpg"
+        }
+      ],
+      "description": "A high-end smartphone with advanced camera and long battery life.",
+      "inStock": false,
+      "availability": "Out of Stock",
+      "rating": 4.5,
+      "brand": "iphone",
+      "company": "iphone",
+      "country": "california",
+      "isExport": true,
+      "specification": {
+        "screen": "6.5 inches OLED",
+        "processor": "apple A18 chip",
+        "ram": "8GB",
+        "storage": "256GB"
+      },
+      "warranty": "2 years"
+    },
+    {
+      "id": 2,
+      "name": "iPhone Air",
+      "price": 119900,
+      "images": [
+        {
+          "name": "iPhone Air",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760187989/614MsdnfBxL._SX679__bzhfmj.jpg"
+        },
+        {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760188099/61sK4bjgTmL._SL1500__iaexn6.jpg"
+        }
+        ,
+        {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760188233/51qDO7tXmIL._SL1500__otsm0t.jpg"
+        }
+        ,
+        {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760188235/71qmq2lXNuL._SL1500__yxohcx.jpg"
+        }
+        ,
+        {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760188245/71t3D5mhhiL._SL1500__vueigd.jpg"
+        }
+        ,
+        {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760188253/61EYJi8XY1L._SL1500__sawxlf.jpg"
+        }
+      ],
+      "description": " Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Light Gold",
+      "inStock": true,
+      "availability": "In Stock",
+      "rating": 4.5,
+      "brand": "iphone",
+      "company": "iphone",
+      "country": "california",
+      "isExport": true,
+      "specification": {
+        "screen": "6.5 inches OLED",
+        "processor": "apple A18 chip",
+        "ram": "8GB",
+        "storage": "256GB"
+      },
+      "warranty": "2 years"
+    },
+    {
+      "id": 3,
+      "name": "iPhone 17 Pro",
+      "price": 154000,
+      "images": [
+        {
+          "name": "iPhone 17 Pro 512 GB",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760188503/618vU2qKXQL._SL1500__ehqql9.jpg"
+        },
+        {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760188468/91JZmCrB9aL._SL1500__wh5jxi.jpg"
+        }
+        ,
+        {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760188471/71FKiQAdCKL._SL1500__dhzm05.jpg"
+        }
+        ,
+        {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760188483/81MxB61jptL._SL1500__tdla0r.jpg"
+        }
+        ,
+        {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760188754/71zwfwSC3EL._SL1500__wazwm0.jpg"
+        }
+        ,
+        {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760188798/61GINuBf3JL._SL1500__kg80ov.jpg"
+        }
+      ],
+      "description": " 15.93 cm (6.3″) Display with Promotion up to 120Hz, A19 Pro Chip, Breakthrough Battery Life, Pro Fusion Camera System with Center Stage Front Camera; Deep Blue",
+      "inStock": true,
+      "availability": "In Stock",
+      "rating": 4.5,
+      "brand": "iphone",
+      "company": "iphone",
+      "country": "california",
+      "isExport": true,
+      "specification": {
+        "screen": "6.5 inches OLED",
+        "processor": "apple A18 chip",
+        "ram": "8GB",
+        "storage": "256GB"
+      },
+      "warranty": "2 years"
+    }
+    ,
+    {
+      "id": 4,
+      "name": "iPhone 17",
+      "price": 154000,
+      "images": [
+        {
+          "name": "iPhone 17",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760189319/617O_RkwdPL._SL1500__aylbyr.jpg"
+        },
+        {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760189321/91T1qDc_uGL._SL1500__ollnug.jpg"
+        }
+        ,
+        {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760189335/715MT7SzKiL._SL1500__cjdiov.jpg"
+        }
+        ,
+        {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760189343/716ITcuqXLL._SL1500__ip61wu.jpg"
+        }
+        ,
+        {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760189353/71ZC8eeHaNL._SL1500__fcj5ar.jpg"
+        }
+        ,
+        {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760189457/61RT4wGIoQL._SL1500__hmotbb.jpg"
+        }
+      ],
+      "description": "15.93 cm (6.3″) Display with Promotion, A19 Chip, Center Stage Front Camera for Smarter Group Selfies, Improved Scratch Resistance, All-Day Battery Life; Black",
+      "inStock": true,
+      "availability": "In Stock",
+      "rating": 4.5,
+      "brand": "iphone",
+      "company": "iphone",
+      "country": "california",
+      "isExport": true,
+      "specification": {
+        "screen": "6.5 inches OLED",
+        "processor": "apple A18 chip",
+        "ram": "8GB",
+        "storage": "256GB"
+      },
+      "warranty": "2 years"
+    }
+    ,
+    {
+      "id": 5,
+      "name": "iPhone 16e",
+      "price": 154000,
+      "images": [
+        {
+          "name": "iPhone 16e",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760189994/61FMZ9rSZUL._SL1500__obngq1.jpg"
+        },
+        {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760189999/71oGxcr-c9L._SL1500__xan1xg.jpg"
+        }
+        ,
+        {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760190006/71_WS9ij7SL._SL1500__ou0c73.jpg"
+        }
+        ,
+        {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760190012/61nY5YEi8uL._SL1500__gjpyih.jpg"
+        }
+        ,
+        {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760190022/81ofTWx5rPL._SL1500__eqa2ub.jpg"
+        }
+        ,
+        {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760190065/61uWn7-nj3L._SL1500__e6o0x2.jpg"
+        }
+      ],
+      "description": "Built for Apple Intelligence, A18 Chip, Supersized Battery Life, 48MP Fusion. Camera, 15.40 cm (6.1″) Super Retina XDR Display; Black",
+      "inStock": true,
+      "availability": "In Stock",
+      "rating": 4.5,
+      "brand": "iphone",
+      "company": "iphone",
+      "country": "california",
+      "isExport": true,
+      "specification": {
+        "screen": "6.5 inches OLED",
+        "processor": "apple A18 chip",
+        "ram": "8GB",
+        "storage": "256GB"
+      },
+      "warranty": "2 years"
+    }
+    ,
+    {
+      "id": 6,
+      "name": "iPhone 15",
+      "price": 54000,
+      "images": [
+        {
+          "name": "iPhone 15",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760190287/71657TiFeHL._SL1500__qt3kal.jpg"
+        },
+        {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760190304/51brdXeugJL._SL1500__fgkqho.jpg"
+        }
+        ,
+        {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760190311/712CBkmhLhL._SL1500__fygblb.jpg"
+        }
+        ,
+        {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760190317/61f4dTush1L._SL1500__rbepyi.jpg"
+        }
+        ,
+        {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760190325/81BnjSLm2oL._SL1500__k6db4s.jpg"
+        }
+        ,
+        {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760190328/617JW0DrG8L._SL1500__wijhe3.jpg"
+        }
+      ],
+      "description": "a smartphone with a 6.1-inch Super Retina XDR OLED display, an A16 Bionic chip, and a 48MP main camera",
+      "inStock": true,
+      "availability": "In Stock",
+      "rating": 4.5,
+      "brand": "iphone",
+      "company": "iphone",
+      "country": "california",
+      "isExport": true,
+      "specification": {
+        "screen": "6.5 inches OLED",
+        "processor": "apple A18 chip",
+        "ram": "8GB",
+        "storage": "256GB"
+      },
+      "warranty": "2 years"
+    }
+    ,
+    {
+      "id": 7,
+      "name": "iPhone 14",
+      "price": 61000,
+      "images": [
+        {
+          "name": "iPhone 14",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760196976/61cwywLZR-L._SL1500__orvzve.jpg"
+        },
+        {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760196991/51lRv8lbOVL._SL1500__qzyouh.jpg"
+        }
+        ,
+        {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760196998/71KdlxeM59L._SL1500__vmksq8.jpg"
+        }
+        ,
+        {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760197007/711JE_dD1KL._SL1500__dd0ef3.jpg"
+        }
+        ,
+        {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760197010/81LtCGVH_dL._SL1500__mtu9xy.jpg"
+        }
+        ,
+        {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760197062/61xGIi8VUAL._SL1500__bwav4r.jpg"
+        }
+      ],
+      "description": "a smartphone with a 6.1-inch Super Retina XDR OLED display",
+      "inStock": true,
+      "availability": "In Stock",
+      "rating": 4.5,
+      "brand": "iphone",
+      "company": "iphone",
+      "country": "california",
+      "isExport": true,
+      "specification": {
+        "screen": "6.5 inches OLED",
+        "processor": "apple A18 chip",
+        "ram": "8GB",
+        "storage": "256GB"
+      },
+      "warranty": "2 years"
+    }
+    ,
+    {
+      "id": 8,
+      "name": "MacBook Air",
+      "price": 119000,
+      "images": [
+        {
+          "name": "MacBook Air",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760198960/71gn83R0DPL._SL1500__nrgzgz.jpg"
+        },
+        {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760198968/61k4IsbwIKL._SL1500__cezfuq.jpg"
+        }
+        ,
+        {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760198982/71ggpDbxFIL._SL1500__d4vyig.jpg"
+        }
+        ,
+        {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760198997/81_fYEpvkjL._SL1500__ns9kng.jpg"
+        }
+        ,
+        {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760199009/61-Bo1RJXXL._SL1500__oveygz.jpg"
+        }
+        ,
+        {
+          "name": "",
+          "url": "https://res.cloudinary.com/dalzpiome/image/upload/v1760199014/61yxaIwyZGL._SL1500__wlqs01.jpg"
+        }
+      ],
+      "description": "15-inch, Apple M4 chip with 10-core CPU and 10-core GPU, 16GB Unified Memory, 256GB - Sky Blue",
+      "inStock": true,
+      "availability": "In Stock",
+      "rating": 4.5,
+      "brand": "iphone",
+      "company": "iphone",
+      "country": "california",
+      "isExport": true,
+      "specification": {
+        "screen": "6.5 inches OLED",
+        "processor": "apple A18 chip",
+        "ram": "8GB",
+        "storage": "256GB"
+      },
+      "warranty": "2 years"
+    }
+
+    
+
+  ]
+
+
+}
+
